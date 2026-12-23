@@ -120,8 +120,7 @@ The top important features were:
 | BILL_AMT1 | 3.87% |
 | PAY_AMT4 | 3.33% |
 
-Repayment history features were among the strongest predictors in the model. Feature importance indicates model reliance, not causation.\n\n![CreditGuard feature importance](creditguard_feature_importance.svg)
-
+Repayment history features were among the strongest predictors in the model. Feature importance indicates model reliance, not causation.
 ## Model Saving and Loading
 
 The tuned Random Forest model was saved using Joblib.
