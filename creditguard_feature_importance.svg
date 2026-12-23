@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="620" viewBox="0 0 1000 620">
+  <rect width="1000" height="620" fill="#ffffff"/>
+  <text x="500" y="48" text-anchor="middle" font-family="Arial, sans-serif" font-size="27" font-weight="700" fill="#202124">CreditGuard – Top 10 Random Forest Feature Importances</text>
+  <text x="265" y="92" font-family="Arial, sans-serif" font-size="16" fill="#444">Feature</text>
+  <text x="720" y="92" font-family="Arial, sans-serif" font-size="16" fill="#444">Importance (%)</text>
+  <g font-family="Arial, sans-serif" font-size="17" fill="#202124">
+    <text x="225" y="143" text-anchor="end">PAY_0</text>
+    <text x="225" y="187" text-anchor="end">PAY_2</text>
+    <text x="225" y="231" text-anchor="end">PAY_4</text>
+    <text x="225" y="275" text-anchor="end">PAY_3</text>
+    <text x="225" y="319" text-anchor="end">LIMIT_BAL</text>
+    <text x="225" y="363" text-anchor="end">PAY_AMT1</text>
+    <text x="225" y="407" text-anchor="end">PAY_AMT2</text>
+    <text x="225" y="451" text-anchor="end">PAY_6</text>
+    <text x="225" y="495" text-anchor="end">BILL_AMT1</text>
+    <text x="225" y="539" text-anchor="end">PAY_AMT4</text>
+  </g>
+  <g fill="#3977b8">
+    <rect x="250" y="119" width="460" height="27" rx="4"/>
+    <rect x="250" y="163" width="177.8" height="27" rx="4"/>
+    <rect x="250" y="207" width="108.8" height="27" rx="4"/>
+    <rect x="250" y="251" width="107.2" height="27" rx="4"/>
+    <rect x="250" y="295" width="80.2" height="27" rx="4"/>
+    <rect x="250" y="339" width="77.9" height="27" rx="4"/>
+    <rect x="250" y="383" width="73.8" height="27" rx="4"/>
+    <rect x="250" y="427" width="71.4" height="27" rx="4"/>
+    <rect x="250" y="471" width="69.4" height="27" rx="4"/>
+    <rect x="250" y="515" width="59.7" height="27" rx="4"/>
+  </g>
+  <g font-family="Arial, sans-serif" font-size="16" fill="#202124">
+    <text x="722" y="140">25.61%</text><text x="440" y="184">9.90%</text>
+    <text x="371" y="228">6.06%</text><text x="369" y="272">5.97%</text>
+    <text x="342" y="316">4.47%</text><text x="340" y="360">4.34%</text>
+    <text x="336" y="404">4.11%</text><text x="334" y="448">3.98%</text>
+    <text x="332" y="492">3.87%</text><text x="322" y="536">3.33%</text>
+  </g>
+  <line x1="250" y1="565" x2="730" y2="565" stroke="#777" stroke-width="1"/>
+  <text x="500" y="598" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#666">Feature importance from the tuned Random Forest model; importance does not imply causation.</text>
+</svg>
