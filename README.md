@@ -120,7 +120,7 @@ The top important features were:
 | BILL_AMT1 | 3.87% |
 | PAY_AMT4 | 3.33% |
 
-Repayment history features were among the strongest predictors in the model. Feature importance indicates model reliance, not causation.
+Repayment history features were among the strongest predictors in the model. Feature importance indicates model reliance, not causation.\n\n![CreditGuard feature importance](creditguard_feature_importance.svg)
 
 ## Model Saving and Loading
 
@@ -161,7 +161,7 @@ Among the evaluated models, the tuned Random Forest achieved the highest F1-scor
 Install the required libraries using:
 
 ```bash
-pip install pandas numpy matplotlib seaborn scikit-learn ucimlrepo joblib
+pip install -r requirements.txt
 ```
 
 ### 2. Open Jupyter Notebook
